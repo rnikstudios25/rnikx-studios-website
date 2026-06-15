@@ -19,3 +19,8 @@ https://rnikxstudios.my.canva.site/
 
 ## Contact
 Instagram: @rnikxstudios
+# RNIKX Studios
+
+Creative Design • Photography • Editing • AI Filmmaking
+
+Building creative digital experiences through visual storytelling.
